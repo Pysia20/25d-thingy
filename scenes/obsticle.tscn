@@ -11,8 +11,8 @@ size = Vector2(60, 60)
 script = ExtResource("1_8ss72")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1285119315]
+position = Vector2(0, 648)
 texture = ExtResource("1_1g4wi")
-offset = Vector2(0, 101.5)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1404788221]
 position = Vector2(0, 545)

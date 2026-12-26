@@ -35,9 +35,8 @@ func _process(delta: float) -> void:
 #	if player.started and not game_over:
 #		message_label.hide()
 
-	while next_obsticle_x < player.position.x + SPAWN_AHEAD:
-		spawn_obsticle(next_obsticle_x)
-		next_obsticle_x += SPACING
+	if obsticle_list.size() < 1:
+		spawn_obsticle(950.0)
 
 	if obsticle_list.size() > 0 and obsticle_list[0].position.x < player.position.x - 1000.0:
 		obsticle_list.pop_front().queue_free()
