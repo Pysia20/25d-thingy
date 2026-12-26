@@ -14,5 +14,5 @@ texture = ExtResource("1_1g4wi")
 offset = Vector2(0, 101.5)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1404788221]
-position = Vector2(0, 550)
+position = Vector2(0, 545)
 shape = SubResource("RectangleShape2D_jl8ol")
