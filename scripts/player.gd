@@ -1,7 +1,5 @@
 extends CharacterBody2D
 
-signal died
-
 const JUMP_VELOCITY = -600.0
 
 var alive = true
@@ -17,11 +15,3 @@ func _physics_process(delta: float) -> void:
 		velocity.y = JUMP_VELOCITY
 
 	move_and_slide()
-
-	#on death
-	if (get_slide_collision_count() > 1) or (get_slide_collision_count() > 0 and !is_on_floor()):
-		die()
-
-func die() -> void:
-	alive = false
-	died.emit()

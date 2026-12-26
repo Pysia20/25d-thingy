@@ -24,10 +24,6 @@ var obsticle_list = []
 @onready var message_label = $UI/MessageLabel 
 # @onready var high_label = $UI/HighLabel
 
-func _ready() -> void: #NEW
-	player.died.connect(_on_player_died)
-	#whenever the player emits "died", run the function at the bottom of this script
-
 func _process(delta: float) -> void:
 	borders.position.x = player.position.x
 
@@ -58,6 +54,7 @@ func spawn_obsticle(x: float) -> void:
 	obsticle.position = Vector2(x, 0)
 	# icicles.scored.connect(_on_scored) #NEW
 	# connect each pair's "scored" signal to our function below, just like we did with the coins!
+	obsticle.died.connect(_on_player_died)
 	add_child(obsticle)
 	obsticle_list.append(obsticle)
 
