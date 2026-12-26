@@ -18,3 +18,6 @@ func _physics_process(delta: float) -> void:
 
 func die() -> void:
 	alive = false
+	
+func restart() -> void:
+	alive = true

@@ -4,6 +4,8 @@ extends StaticBody2D
 
 signal died
 
+signal scored
+
 const X_SPEED = -175
 const Y_SPEED = -101
 const colision_velocity = Vector2(X_SPEED, 0)
@@ -17,8 +19,9 @@ func _process(delta: float) -> void:
 		sprite.position.x = X_SPEED * delta
 		sprite.position.y += Y_SPEED * delta
 		
-		if position.x < 10:
+		if position.x < 10 and z_index != 0:
 			z_index = 0
+			scored.emit()
 
 		if (collision_info):
 			die()
