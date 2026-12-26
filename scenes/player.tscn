@@ -2,9 +2,13 @@
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u8vuu"]
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1320119922]
+[node name="Node2D" type="Node2D" unique_id=7320150]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1108221411]
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=950885857]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=158939528]
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1073564461]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=170063870]
 shape = SubResource("RectangleShape2D_u8vuu")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=575097636]
