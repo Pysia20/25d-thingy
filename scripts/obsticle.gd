@@ -17,7 +17,7 @@ func _process(delta: float) -> void:
 		sprite.position.x = X_SPEED * delta
 		sprite.position.y += Y_SPEED * delta
 		
-		if position.x < 0:
+		if position.x < 10:
 			z_index = 0
 
 		if (collision_info):

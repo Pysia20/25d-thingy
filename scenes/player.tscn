@@ -12,6 +12,7 @@ z_index = 1
 script = ExtResource("1_g2els")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1073564461]
+position = Vector2(32, 91)
 texture = ExtResource("1_3vyb7")
 offset = Vector2(0, 97.5)
 
