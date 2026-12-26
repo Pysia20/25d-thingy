@@ -20,6 +20,7 @@ var obsticle_list = []
 
 @onready var player = $Player
 @onready var borders = $Borders
+@onready var paralax = $Parallax2D
 # @onready var score_label = $UI/ScoreLabel 
 @onready var message_label = $UI/MessageLabel 
 # @onready var high_label = $UI/HighLabel
@@ -67,6 +68,9 @@ func spawn_obsticle(x: float) -> void:
 
 func _on_player_died() -> void:
 #	game_over = true
+	paralax.autoscroll.x = 0
+	paralax.autoscroll.y = 0
+	player.die()
 	message_label.text = "christmasn't :c\nPLAY AGAIN?"
 	message_label.show()
 #	await get_tree().create_timer(0.5).timeout

@@ -22,3 +22,5 @@ shape = SubResource("RectangleShape2D_jl8ol")
 position = Vector2(9.536743e-07, 545)
 scale = Vector2(0.46875, 0.4687499)
 texture = ExtResource("3_mime0")
+
+[connection signal="died" from="." to="." method="_on_died"]
