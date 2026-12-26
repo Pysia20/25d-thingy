@@ -12,3 +12,6 @@
 shape = SubResource("RectangleShape2D_u8vuu")
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=575097636]
+offset = Vector2(300, 0)
+limit_top = 0
+limit_bottom = 640

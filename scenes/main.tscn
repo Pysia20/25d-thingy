@@ -1,10 +1,31 @@
 [gd_scene format=3 uid="uid://cg3w3hund561t"]
 
 [ext_resource type="PackedScene" uid="uid://cx7ejngaey5so" path="res://scenes/player.tscn" id="1_0wfyh"]
+[ext_resource type="Texture2D" uid="uid://bxotn4ylo1auh" path="res://assets/ground.png" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://boxfw0eh3k3ka" path="res://scenes/obsticle.tscn" id="2_sugp2"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jyhfs"]
+size = Vector2(3000, 64)
+
 [node name="Main" type="Node" unique_id=843647494]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=995006851]
+repeat_size = Vector2(1400, 808)
+autoscroll = Vector2(-32, -18)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1957397570]
+position = Vector2(309, 439)
+texture = ExtResource("1_sugp2")
 
 [node name="CharacterBody2D" parent="." unique_id=1320119922 instance=ExtResource("1_0wfyh")]
 
 [node name="Node2D" parent="." unique_id=653399764 instance=ExtResource("2_sugp2")]
+
+[node name="Borders" type="StaticBody2D" parent="." unique_id=663623663]
+
+[node name="Floor" type="CollisionShape2D" parent="Borders" unique_id=1356230932]
+position = Vector2(0, 608)
+shape = SubResource("RectangleShape2D_jyhfs")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=900224237]
