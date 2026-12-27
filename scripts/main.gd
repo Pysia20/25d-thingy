@@ -42,8 +42,8 @@ func _process(delta: float) -> void:
 		game_over = false 
 		can_restart = false
 		message_label.hide()
-		paralax.autoscroll.x = -77.0
-		paralax.autoscroll.y = -50.0
+		paralax.autoscroll.x = -462.0
+		paralax.autoscroll.y = -300.0
 
 func spawn_obsticle(x: float) -> void:
 	var obsticle = obsticles_scene.instantiate()

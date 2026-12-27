@@ -12,7 +12,7 @@ script = ExtResource("1_jyhfs")
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=995006851]
 repeat_size = Vector2(2114.59, 1023.54)
-autoscroll = Vector2(-77, -50)
+autoscroll = Vector2(-462, -300)
 follow_viewport = false
 
 [node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1957397570]

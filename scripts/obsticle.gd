@@ -1,13 +1,14 @@
 extends StaticBody2D
 
 @onready var sprite = $Sprite2D
+@onready var gift = $Sprite2D2
 
 signal died
 
 signal scored
 
-const X_SPEED = -175
-const Y_SPEED = -101
+const X_SPEED = -462.0
+const Y_SPEED = -300.0
 const colision_velocity = Vector2(X_SPEED, 0)
 
 var alive = true
@@ -19,9 +20,12 @@ func _process(delta: float) -> void:
 		sprite.position.x = X_SPEED * delta
 		sprite.position.y += Y_SPEED * delta
 		
-		if position.x < 10 and z_index != 0:
+		gift.position = sprite.position + Vector2(60, -60 + (sin(gift.position.y / 18) * 12))
+		
+		if position.x < 50 and z_index != 0:
 			z_index = 0
 			scored.emit()
+			gift.offset.x = -1000
 
 		if (collision_info):
 			die()

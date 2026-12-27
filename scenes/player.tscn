@@ -2,7 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://hs3h28gky25g" path="res://assets/player.png" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://hc1mpdetljq3" path="res://scripts/player.gd" id="1_g2els"]
-[ext_resource type="Texture2D" uid="uid://dbygxeraaiu2m" path="res://icon.svg" id="3_qhqgy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u8vuu"]
 size = Vector2(60, 60)
@@ -24,8 +23,3 @@ shape = SubResource("RectangleShape2D_u8vuu")
 offset = Vector2(300, 0)
 limit_top = 0
 limit_bottom = 640
-
-[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=549550451]
-position = Vector2(-0.5, 544)
-scale = Vector2(0.47656247, 0.46874997)
-texture = ExtResource("3_qhqgy")
