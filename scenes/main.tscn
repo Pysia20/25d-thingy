@@ -11,13 +11,13 @@ size = Vector2(3000, 64)
 script = ExtResource("1_jyhfs")
 
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=995006851]
-repeat_size = Vector2(1400, 808)
-autoscroll = Vector2(-175, -101)
-repeat_times = 3
-ignore_camera_scroll = true
+repeat_size = Vector2(1938.545, 1119)
+autoscroll = Vector2(-77, -50)
+follow_viewport = false
 
 [node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1957397570]
-position = Vector2(309, 439)
+position = Vector2(312, 1066)
+scale = Vector2(3, 3)
 texture = ExtResource("1_sugp2")
 
 [node name="Player" parent="." unique_id=1320119922 instance=ExtResource("1_0wfyh")]
