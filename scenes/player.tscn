@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://hs3h28gky25g" path="res://assets/player.png" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://hc1mpdetljq3" path="res://scripts/player.gd" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://bykxhqmyypjnp" path="res://assets/snowflake.png" id="2_qhqgy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_u8vuu"]
 size = Vector2(60, 60)
@@ -9,6 +10,21 @@ size = Vector2(60, 60)
 [node name="Player" type="CharacterBody2D" unique_id=950885857]
 z_index = 1
 script = ExtResource("1_g2els")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=425248724]
+amount = 500
+texture = ExtResource("2_qhqgy")
+emission_shape = 4
+emission_points = PackedVector2Array(2.9, 218.669, 41.849, 191.01)
+emission_colors = PackedColorArray()
+direction = Vector2(-1.54, -1)
+spread = 4.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 550.0
+initial_velocity_max = 550.0
+scale_amount_min = 3.0
+scale_amount_max = 4.0
+color = Color(0.33525756, 0.34114072, 0.34375, 1)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1073564461]
 position = Vector2(50, 88)

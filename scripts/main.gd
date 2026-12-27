@@ -16,6 +16,7 @@ var can_restart = false
 @onready var score_label = $UI/ScoreLabel 
 @onready var message_label = $UI/MessageLabel 
 @onready var high_label = $UI/HighLabel
+@onready var particles = $CPUParticles2D
 
 func _process(delta: float) -> void:
 	borders.position.x = player.position.x
@@ -38,6 +39,9 @@ func _process(delta: float) -> void:
 		message_label.hide()
 		paralax.autoscroll.x = -462.0
 		paralax.autoscroll.y = -300.0
+		particles.restart()
+		particles.speed_scale = 1
+		player.restart()
 
 func spawn_obsticle(x: float) -> void:
 	var obsticle = obsticles_scene.instantiate()
@@ -55,6 +59,7 @@ func _on_scored() -> void:
 		high_label.text = str(highScore)
 
 func _on_player_died() -> void:
+	particles.speed_scale = 0
 	game_over = true
 	paralax.autoscroll.x = 0
 	paralax.autoscroll.y = 0
@@ -63,4 +68,3 @@ func _on_player_died() -> void:
 	message_label.show()
 	await get_tree().create_timer(0.5).timeout
 	can_restart = true
-	player.restart()

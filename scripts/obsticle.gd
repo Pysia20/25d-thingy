@@ -29,7 +29,6 @@ func _process(delta: float) -> void:
 
 		if (collision_info):
 			die()
-			print("test")
 
 func die() -> void:
 	died.emit()
