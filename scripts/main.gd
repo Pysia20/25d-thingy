@@ -17,6 +17,7 @@ var can_restart = false
 @onready var message_label = $UI/MessageLabel 
 @onready var high_label = $UI/HighLabel
 @onready var particles = $CPUParticles2D
+@onready var panel = $UI/Panel2
 
 func _process(delta: float) -> void:
 	borders.position.x = player.position.x
@@ -37,6 +38,7 @@ func _process(delta: float) -> void:
 		game_over = false 
 		can_restart = false
 		message_label.hide()
+		panel.hide()
 		paralax.autoscroll.x = -462.0
 		paralax.autoscroll.y = -300.0
 		particles.restart()
@@ -65,6 +67,7 @@ func _on_player_died() -> void:
 	paralax.autoscroll.y = 0
 	player.die()
 	message_label.text = "christmasn't :c\nPLAY AGAIN?"
+	panel.show()
 	message_label.show()
 	await get_tree().create_timer(0.5).timeout
 	can_restart = true
