@@ -3,12 +3,6 @@ extends Node
 
 const obsticles_scene = preload("res://scenes/obsticle.tscn")
 
-const SPACING = 450.0
-const SPAWN_AHEAD = 1500.0
-const GAP_Y_MIN = 205.0
-const GAP_Y_MAX = 435.0
-
-var next_obsticle_x = 900.0
 var obsticle_list = []
 
 var score = 0 
@@ -29,7 +23,7 @@ func _process(delta: float) -> void:
 	if obsticle_list.size() < 1:
 		spawn_obsticle(950.0)
 
-	if obsticle_list.size() > 0 and obsticle_list[0].position.x < player.position.x - 1000.0:
+	if obsticle_list.size() > 0 and obsticle_list[0].position.x < player.position.x - 400.0:
 		obsticle_list.pop_front().queue_free()
 
 	#press space to try again once we've crashed

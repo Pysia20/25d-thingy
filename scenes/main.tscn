@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://cx7ejngaey5so" path="res://scenes/player.tscn" id="1_0wfyh"]
 [ext_resource type="Script" uid="uid://bsjbkt31fmfkv" path="res://scripts/main.gd" id="1_jyhfs"]
 [ext_resource type="Texture2D" uid="uid://bxotn4ylo1auh" path="res://assets/ground.png" id="1_sugp2"]
+[ext_resource type="Texture2D" uid="uid://bykxhqmyypjnp" path="res://assets/snowflake.png" id="4_jyhfs"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jyhfs"]
 size = Vector2(3000, 64)
@@ -19,6 +20,24 @@ follow_viewport = false
 position = Vector2(1246, 1081)
 scale = Vector2(3, 3)
 texture = ExtResource("1_sugp2")
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="." unique_id=1685165871]
+position = Vector2(1346, 1048)
+amount = 5000
+texture = ExtResource("4_jyhfs")
+lifetime = 5.0
+preprocess = 5.0
+emission_shape = 3
+emission_rect_extents = Vector2(600, 400)
+direction = Vector2(-1.54, -1)
+spread = 0.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 550.0
+initial_velocity_max = 550.0
+angle_min = -235.4
+angle_max = 235.4
+scale_amount_min = 4.0
+scale_amount_max = 8.0
 
 [node name="Player" parent="." unique_id=1320119922 instance=ExtResource("1_0wfyh")]
 
@@ -42,6 +61,7 @@ offset_right = -274.0
 offset_bottom = -6.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_font_sizes/font_size = 64
 horizontal_alignment = 1
 vertical_alignment = 1
 
